@@ -1,0 +1,12 @@
+{
+  "source": "synthetic",
+  "platform": "Linux",
+  "opencv": "4.14.0",
+  "detail": false,
+  "frames": 30,
+  "mean_faces": 0.0,
+  "mean_crops": 1.0,
+  "mean_ms": 89.49,
+  "p50_ms": 87.76,
+  "p95_ms": 100.56
+}
